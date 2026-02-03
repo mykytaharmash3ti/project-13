@@ -1,0 +1,38 @@
+h2 {
+    margin: 0;
+}
+#a {width: 80%;}
+#b {display: flex;}
+#header {
+    background-color: rgb(178, 178, 255);
+    text-align: center;
+    height: 80px;
+}
+#nav {
+    background-color: rgb(189, 97, 255);
+    height: 50px;
+    text-align: center;
+}
+#main {display: flex;}
+#lewa {
+    background-color: rgb(147, 255, 126);
+    min-height: 100px;
+    width: 50%;
+    text-align: center;
+}
+#mid {
+    background-color: rgb(247, 229, 68);
+    min-height: 100px;
+    width: 50%;
+    text-align: center;
+}
+#boczny {
+    background-color: rgb(255, 179, 212);
+    min-height: 100px;
+    width: 20%;
+    text-align: center;
+}
+#footer {
+    background-color: rgb(104, 255, 192);
+    text-align: center;
+}
